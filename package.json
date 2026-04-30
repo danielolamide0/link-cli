@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "turbo run build",
-    "dev": "turbo watch build",
+    "build": "node init && turbo run build",
+    "dev": "node init && turbo watch build",
     "typecheck": "turbo run typecheck",
     "test": "turbo run test",
     "lint": "biome lint .",
@@ -15,6 +15,8 @@
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "@changesets/cli": "^2.30.0",
+    "dotenv": "^8.2.0",
+    "node-fetch": "^3.3.2",
     "turbo": "^2.9.3",
     "typescript": "^5.9.3"
   },
