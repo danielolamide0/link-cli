@@ -12,7 +12,7 @@
     }
   },
   "scripts": {
-    "build": "node init && tsup",
+    "build": "tsup",
     "typecheck": "tsc",
     "test": "vitest run"
   },

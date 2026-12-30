@@ -21,11 +21,11 @@
     "access": "public"
   },
   "scripts": {
-    "build": "node init && tsup",
+    "build": "tsup",
     "prepack": "cp ../../README.md ../../LICENSE .",
     "typecheck": "tsc",
     "test": "vitest run",
-    "dev": "node init && tsx src/cli.tsx"
+    "dev": "tsx src/cli.tsx"
   },
   "dependencies": {
     "incur": "^0.4.1",
